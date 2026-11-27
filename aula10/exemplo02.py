@@ -1,3 +1,6 @@
+import random #numeros aleatorios
+import subprocess
+
 def dobro(x):
     res = x * 2
     return res
@@ -10,11 +13,15 @@ def quadrado(x):
     res = x ** 2
     return res
 
-valor = int(input('informe o numero: '))
+#valor = int(input('informe o numero: '))
+subprocess.run('cls', shell=True)
+valor = random.randint(10, 100)
+valor = random.randint(1, 10)
+print(f'Númenro {valor}\nSegundo Número {valor}')
 
 print("""
 [2] - Dobro
-[3]- Triplo
+[3] - Triplo
 [4] - Quadrado
 """)
 

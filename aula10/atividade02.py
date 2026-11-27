@@ -1,3 +1,7 @@
+#importando Bibliotecas 
+import random #numeros aleatorios
+import subprocess #processos
+
 def multiplicação(v1, v2):
     res = valor1 * valor2
     return res
@@ -14,8 +18,13 @@ def divisão(v1, v2):
     res = valor1 + valor2
     return res
 
-valor1 = float(input('informe o primeiro numero: '))
-valor2 = float(input('informe o segundo numero: '))
+# valor1 = float(input('informe o primeiro numero: '))
+# valor2 = float(input('informe o segundo numero: '))
+
+subprocess.run('cls', shell=True)
+valor1 = random.randint(10, 100)
+valor2 = random.randint(1, 10)
+print(f'Númenro {valor1}\n e número {valor2}')
 
 print("""
 [1] - multiplicação
